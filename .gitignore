@@ -223,3 +223,9 @@ __marimo__/
 .streamlit/secrets.toml
 Keys.py
 /data/
+
+#MLflow
+mlflow.db*
+mlruns/
+__pycache__/
+Keys.py
